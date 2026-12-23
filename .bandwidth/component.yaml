@@ -15,4 +15,5 @@ metadata:
 spec:
   type: Utility
   owner: github/band-swi
+  system: swi-shared-ec2-runners
   lifecycle: Production
